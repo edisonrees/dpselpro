@@ -58,6 +58,45 @@ Key relationships worth remembering:
 
 ---
 
+## 1b. Circulation — the park is a ring around Miniland
+
+This is the key navigational fact. The lands are strung along a **loop**, with
+Miniland filling the middle of it:
+
+```
+  TECHNIC → KINGDOMS → IMAGINATION → NINJAGO → ADVENTURE → LEGO CITY
+     ↑                                                          ↓
+     └──────────────── THE BEGINNING (entrance) ────────────────┘
+```
+
+Consequences for giving directions:
+
+- From anywhere, there are only **two** ways to go: **clockwise** (toward LEGO
+  City) or **anticlockwise** (toward LEGO Technic). Pick whichever crosses
+  fewer lands.
+- **Miniland cuts across the middle**, so it's the shortcut between the two
+  sides of the ring — use it to avoid walking the long way round.
+- The two ends of the ring both terminate at **The Beginning**, so "head back
+  to the entrance" is always achievable by continuing in either direction.
+- **LEGO Technic ↔ Kingdoms** and **Adventure ↔ LEGO City** are the two
+  corners where the loop turns.
+
+### Identifying a location from a photo — visual cues per land
+
+| Land | Look for |
+|---|---|
+| The Beginning | Big red-brick retail facades, wide open paved plaza, ticket booths |
+| LEGO Technic | Blue/grey industrial steel theming, exposed coaster track, gear motifs |
+| LEGO Kingdoms | Grey stone castle walls, blue conical turret roofs, timber/medieval market stalls |
+| Imagination | The tall white Observation Tower, primary-colour geometric blocks, DUPLO pastels |
+| NINJAGO World | Red/black Japanese temple gate and roofs, gold dragon motifs, bamboo |
+| Land of Adventure | Sandstone Egyptian ruins, hieroglyphs, jungle planting, dinosaur models |
+| LEGO City | Miniature road circuits, traffic signs, red fire station, blue airport tower, lighthouse |
+| Miniland | Knee-height LEGO scale models of real buildings, lots of water channels |
+| Water Park | Tangled multicoloured slide flumes, sand, palms, wave pool |
+
+---
+
 ## 2. Numbering caution
 
 The Theme Park and the Water Park use **separate number series that overlap**.
